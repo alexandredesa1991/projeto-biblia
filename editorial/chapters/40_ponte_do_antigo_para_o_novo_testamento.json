@@ -1,0 +1,123 @@
+{
+  "orig_index": 40,
+  "group": "PONTE, EVANGELHOS E ATOS",
+  "title": "PONTE DO ANTIGO PARA O NOVO TESTAMENTO",
+  "is_interlude": true,
+  "image": "image41.jpg",
+  "bg_color": "FFF1F2",
+  "accent_color": "E11D48",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "As cortinas de Malaquias se fecham. O céu fica em silêncio. Nenhum anjo, nenhuma sarça ardente, nenhum profeta gritando nas praças. Durante **400 anos**, Deus não diz uma única palavra oficial a Israel. É o chamado \"Período Intertestamentário\"."
+    },
+    {
+      "type": "paragraph",
+      "text": "Muitos judeus acharam que Deus os tinha abandonado. Mas, na verdade, os bastidores estavam a todo vapor. Deus não estava inativo; Ele estava preparando o palco mundial com precisão cirúrgica para o maior evento da história humana: a chegada do Messias. O apóstolo Paulo chamaria esse momento exato de *\"a plenitude dos tempos\"* (Gl 4:4)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Para entender o Novo Testamento, você precisa saber como o mundo mudou radicalmente nesses quatro séculos. Vamos ligar os pontos."
+    },
+    {
+      "type": "heading2",
+      "text": "1. O Palco Cultural: A Revolução Grega"
+    },
+    {
+      "type": "paragraph",
+      "text": "No final do Antigo Testamento, a Pérsia dominava o mundo. Mas, de repente, surge um jovem general macedônio que conquista o mundo conhecido em apenas 10 anos: **Alexandre, o Grande**."
+    },
+    {
+      "type": "paragraph",
+      "text": "Alexandre não queria apenas conquistar terras; ele queria \"helenizar\" o mundo (espalhar a cultura grega). Isso teve duas consequências vitais para o Evangelho:"
+    },
+    {
+      "type": "bullet",
+      "text": "**O Idioma Universal (Grego Koiné):** Alexandre obrigou todos os povos conquistados a falarem grego. Pela primeira vez na história, alguém em Roma podia escrever uma carta e alguém no Egito conseguia ler. Isso preparou a \"estrada linguística\" para que o Novo Testamento fosse escrito numa língua acessível a todos."
+    },
+    {
+      "type": "bullet",
+      "text": "**A Septuaginta (LXX):** Em Alexandria (Egito), a Bíblia Hebraica (Antigo Testamento) foi traduzida para o grego por cerca de 70 sábios judeus. Esta tradução tornou as Escrituras acessíveis aos gentios (não judeus) e seria a Bíblia que Jesus e os apóstolos mais citariam."
+    },
+    {
+      "type": "heading2",
+      "text": "2. O Palco Político: A Revolta dos Macabeus"
+    },
+    {
+      "type": "paragraph",
+      "text": "Após a morte de Alexandre, o seu império foi dividido. Israel ficou no meio de um cabo de guerra entre a dinastia dos Ptolomeus (Egito) e a dos Selêucidas (Síria)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cerca de 167 a.C., um rei selêucida louco chamado **Antíoco Epifânio** decidiu destruir a religião judaica. Ele proibiu a circuncisão, a guarda do sábado e cometeu a pior das abominações: **sacrificou um porco no altar do Templo em Jerusalém** e ergueu uma estátua de Zeus no Santo dos Santos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Isso gerou uma revolta sangrenta liderada por uma família de sacerdotes conhecida como os **Macabeus** (os \"Martelos\"). Incrivelmente, através de táticas de guerrilha, eles venceram o poderoso exército sírio, limparam o Templo e rededicaram o altar. Os judeus celebram este milagre até hoje na festa de **Hanukkah**, a Festa da Dedicação citada no Evangelho (Jo 10:22). Por cerca de 100 anos, Israel voltou a ser uma nação independente, governada pela dinastia Hasmoneia."
+    },
+    {
+      "type": "heading2",
+      "text": "3. O Palco Estrutural: A Bota de Ferro de Roma"
+    },
+    {
+      "type": "paragraph",
+      "text": "A independência judaica não durou. Em 63 a.C., o general romano Pompeu invadiu Jerusalém, e a Judeia se tornou província do **Império Romano**. Roma era brutal e cobrava impostos pesadíssimos, mas trouxe três coisas que facilitariam a expansão do cristianismo:"
+    },
+    {
+      "type": "numbered",
+      "text": "**A** ***Pax Romana*** **(Paz Romana):** O império extinguiu os conflitos entre nações menores e acabou com a pirataria no Mediterrâneo. O mundo estava em relativa paz."
+    },
+    {
+      "type": "numbered",
+      "text": "**A Rede de Estradas:** Roma construiu as melhores e mais seguras estradas de pedra que o mundo já tinha visto (para movimentar suas tropas rapidamente). Os apóstolos, como Paulo, usariam essas mesmas estradas para levar o Evangelho aos confins do mundo."
+    },
+    {
+      "type": "numbered",
+      "text": "**Herodes, o Grande:** Um rei idumeu (descendente de Esaú), paranoico e cruel, foi colocado por Roma para governar os judeus. Para agradar ao povo que o odiava, fez uma reforma colossal no Segundo Templo, transformando-o numa das maravilhas do mundo antigo — é neste pátio luxuoso que Jesus vai pregar e derrubar as mesas (Mt 21:12)."
+    },
+    {
+      "type": "heading2",
+      "text": "4. O Palco Religioso: Os Novos Atores"
+    },
+    {
+      "type": "paragraph",
+      "text": "Quando você lê o Antigo Testamento, não encontra \"Fariseus\" nem \"Sinagogas\". De onde eles surgiram? Nasceram nestes 400 anos de turbulência:"
+    },
+    {
+      "type": "bullet",
+      "text": "**As Sinagogas:** Durante o exílio (sem Templo), os judeus começaram a se reunir localmente para ler a Lei. A sinagoga se tornou o centro comunitário em cada cidade, e Jesus e Paulo começariam sempre suas pregações ali (At 17:1-2)."
+    },
+    {
+      "type": "bullet",
+      "text": "**Os Fariseus (\"Os Separados\"):** Surgiram durante a helenização. Eram a classe média que lutou para manter a Lei pura contra influências pagãs. Inicialmente eram \"heróis da resistência\", mas com o tempo transformaram a Lei num sistema sufocante de regras externas."
+    },
+    {
+      "type": "bullet",
+      "text": "**Os Saduceus:** A elite aristocrática e sacerdotal, dona do Templo e aliada política de Roma. Só aceitavam os cinco livros de Moisés (Torá) e não acreditavam em anjos nem na ressurreição dos mortos (At 23:6-8)."
+    },
+    {
+      "type": "bullet",
+      "text": "**Os Zelotes:** O grupo extremista e revolucionário que acreditava que a única forma de trazer o Reino de Deus era pela luta armada contra Roma. (Jesus escolheria um deles, Simão o Zelote, ao lado do cobrador de impostos Mateus — uma mistura explosiva! Mt 10:3-4)."
+    },
+    {
+      "type": "bullet",
+      "text": "**O Sinédrio:** Uma espécie de Supremo Tribunal Judaico, composto por 70 líderes (fariseus e saduceus) liderados pelo Sumo Sacerdote."
+    },
+    {
+      "type": "heading2",
+      "text": "O Resumo da Ópera"
+    },
+    {
+      "type": "paragraph",
+      "text": "No silêncio de 400 anos, Deus unificou o mundo com o **grego**, ligou o mundo com as **estradas romanas** e espalhou judeus (e **sinagogas**) por todo o império para servirem como \"bases\" missionárias."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ao mesmo tempo, em Israel, o povo estava esmagado, pobre, oprimido sob a bota romana e governado por uma elite religiosa corrupta. O desespero era total e a expectativa por um Salvador nunca tinha sido tão alta. A lenha estava seca, o palco perfeitamente iluminado — só faltava o Protagonista entrar em cena."
+    },
+    {
+      "type": "paragraph",
+      "text": "**O Gancho:** E de repente, o silêncio de quatro séculos é quebrado pelo choro de um bebê na pequena vila de Belém. Abra a página seguinte e descubra como as promessas antigas finalmente se cumprem na abertura do **Evangelho de Mateus** (Mt 1:1, 18-23)."
+    }
+  ]
+}

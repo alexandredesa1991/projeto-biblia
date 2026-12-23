@@ -1,0 +1,175 @@
+{
+  "orig_index": 20,
+  "group": "POÉTICOS E SABEDORIA",
+  "title": "PROVÉRBIOS",
+  "is_interlude": false,
+  "image": "image21.jpg",
+  "bg_color": "F5F3FF",
+  "accent_color": "7C3AED",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Se Salmos nos ensinou a orar, **Provérbios** vai nos ensinar a **viver**."
+    },
+    {
+      "type": "paragraph",
+      "text": "Muitas pessoas leem este livro como se fosse um \"biscoito da sorte\" espiritual, cheio de frases soltas. Mas ele é muito mais. É um curso intensivo de sobrevivência moral. Se você quer saber como lidar com dinheiro, fofoca, preguiça, sexo, filhos e chefes chatos, este é o manual."
+    },
+    {
+      "type": "paragraph",
+      "text": "Saímos do Templo (adoração) e vamos para a praça do mercado e para a mesa de jantar (vida prática)."
+    },
+    {
+      "type": "heading2",
+      "text": "1. O CENÁRIO (Intro)"
+    },
+    {
+      "type": "paragraph",
+      "text": "A maior parte do livro foi escrita ou compilada pelo Rei **Salomão** (c. 970 a.C.), no auge da sua sabedoria, antes de sua queda. Imagine um pai sábio e idoso sentando-se com o seu filho jovem e impulsivo, que está prestes a sair de casa. O objetivo não é dar leis (como em Levítico) nem profecias (como em Isaías), mas passar **Sabedoria** (em hebraico, *Hokmah*). Esta palavra significa \"habilidade\" — como a habilidade de um marceneiro ou músico. Provérbios ensina a \"habilidade de viver bem\" num mundo complexo criado por Deus."
+    },
+    {
+      "type": "heading2",
+      "text": "2. A NARRATIVA PASSO A PASSO"
+    },
+    {
+      "type": "paragraph",
+      "text": "Como não é uma história linear, vamos dividir o livro como se fosse um drama em três atos sobre as escolhas da vida."
+    },
+    {
+      "type": "heading3",
+      "text": "Ato I: O Duelo das Duas Senhoras (Capítulos 1-9)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Aqui temos uma narrativa poética. O pai apresenta ao filho duas mulheres metafóricas que estão nas esquinas da cidade gritando, tentando seduzir a alma do jovem."
+    },
+    {
+      "type": "numbered",
+      "text": "**A Senhora Sabedoria:** Ela é nobre, construiu sua casa sobre sete colunas e preparou um banquete. Ela grita: *\"Quem é simples, venha para cá!\"* (Pv 9:1, 4). Oferece vida, honra e riquezas duradouras, e estava com Deus na criação do mundo."
+    },
+    {
+      "type": "numbered",
+      "text": "**A Senhora Loucura (ou a Mulher Imoral):** Ela é barulhenta, sedutora e perigosa. Diz: *\"As águas roubadas são doces\"* (Pv 9:17). O caminho dela parece excitante (prazer imediato, dinheiro fácil), mas sua casa é a antecâmara da morte."
+    },
+    {
+      "type": "paragraph",
+      "text": "O pai implora ao filho que não desvie o coração. O pré-requisito para aceitar o convite da Senhora Sabedoria é o **Temor do Senhor** — o princípio do conhecimento (Pv 1:7) — e a entrega confiante: *\"Confia no Senhor de todo o teu coração, e não te estribes no teu próprio entendimento\"* (Pv 3:5-6). Sem reverência a Deus, você pode ter Q.I. alto, mas será um tolo moral."
+    },
+    {
+      "type": "heading3",
+      "text": "Ato II: O Manual de Instruções e os 4 Arquétipos (Capítulos 10-29)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Agora o livro se torna uma coleção de centenas de frases curtas (dísticos). É o \"Twitter\" de Salomão, cobrindo todas as áreas da vida:"
+    },
+    {
+      "type": "bullet",
+      "text": "**A Língua:** *\"A morte e a vida estão no poder da língua\"* (Pv 18:21). Palavras podem curar como remédio ou ferir como espada."
+    },
+    {
+      "type": "bullet",
+      "text": "**O Dinheiro e o Trabalho:** Salomão detesta a preguiça. Ele manda olhar para a formiga, que trabalha sem chefe (Pv 6:6), e avisa que as dívidas tornam a pessoa escrava (Pv 22:7) e que ganhos por fraude somem como fumaça."
+    },
+    {
+      "type": "bullet",
+      "text": "**Relacionamentos:** *\"Melhor é morar no canto do terraço do que com a mulher rixosa na mesma casa\"* (Pv 21:9). Valoriza o amigo que *\"fere com lealdade\"* (Pv 27:6) muito mais do que o inimigo que beija com falsidade."
+    },
+    {
+      "type": "bullet",
+      "text": "**O Orgulho:** *\"A soberba precede a ruína\"* (Pv 16:18)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Para que você reconheça esses caminhos na vida real, Provérbios coloca em cena **4 arquétipos** humanos inesquecíveis:"
+    },
+    {
+      "type": "bullet",
+      "text": "**O Sábio:** Humilde, teme a Deus, escuta conselhos e ama ser corrigido para ficar ainda mais sábio (Pv 9:9)."
+    },
+    {
+      "type": "bullet",
+      "text": "**O Tolo:** Teimoso e impulsivo, ignora a instrução e tem certeza de que seu próprio caminho está sempre certo (Pv 12:15)."
+    },
+    {
+      "type": "bullet",
+      "text": "**O Preguiçoso:** Vive de desculpas absurdas para evitar esforço (*\"Há um leão no caminho!\"*, Pv 26:13) e colhe escassez."
+    },
+    {
+      "type": "bullet",
+      "text": "**O Escarnecedor:** Arrogante e cínico, zomba da verdade e odeia ser confrontado — o perfil mais difícil de resgatar (Pv 9:7-8)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Não há enredo aqui, apenas a realidade nua e crua: ações têm consequências. Se você planta vento, colhe tempestade."
+    },
+    {
+      "type": "heading3",
+      "text": "Ato III: O Cético e a Mulher Virtuosa (Capítulos 30-31)"
+    },
+    {
+      "type": "paragraph",
+      "text": "O livro termina com dois apêndices atribuídos a sábios não israelitas:"
+    },
+    {
+      "type": "bullet",
+      "text": "**Agur (Cap. 30):** Um homem humilde que admite sua ignorância (*\"Não tenho a sabedoria humana... Quem subiu ao céu e desceu?\"*, Pv 30:2-4) e observa a natureza com espanto."
+    },
+    {
+      "type": "bullet",
+      "text": "**Lemuel e a Mãe Sábia (Provérbios 31):** O livro fecha com um poema acróstico (cada verso começa com uma letra do alfabeto hebraico) descrevendo a **Mulher Virtuosa** (Pv 31:10-31). Longe de ser apenas uma \"dona de casa perfeita\", ela é empreendedora imobiliária (*\"examina uma herdade e adquire-a\"*, Pv 31:16), comerciante, filantropa que ajuda os pobres e gestora forte (*\"força e dignidade são os seus vestidos\"*, Pv 31:25). Ela é a personificação prática da Senhora Sabedoria do capítulo 1."
+    },
+    {
+      "type": "heading2",
+      "text": "3. PAUSA PARA ENTENDIMENTO"
+    },
+    {
+      "type": "paragraph",
+      "text": "**O que isso significa?**"
+    },
+    {
+      "type": "numbered",
+      "text": "**Provérbios são princípios, não promessas:** Quando o livro diz *\"Ensina a criança no caminho... e ela não se desviará\"* (Pv 22:6), é uma regra geral de como a vida funciona, não uma garantia mágica de que seu filho nunca vai se rebelar."
+    },
+    {
+      "type": "numbered",
+      "text": "**Jesus é a Sabedoria de Deus:** No Novo Testamento, Jesus diz: *\"Aqui está quem é maior que Salomão\"* (Mt 12:42). Ele é a encarnação da Sabedoria que estava com Deus na fundação do mundo."
+    },
+    {
+      "type": "numbered",
+      "text": "**Caráter > Talento:** O livro insiste que o sucesso na vida não depende da esperteza, mas da retidão."
+    },
+    {
+      "type": "heading2",
+      "text": "4. CONCLUSÃO E CONEXÃO"
+    },
+    {
+      "type": "paragraph",
+      "text": "O livro termina com a imagem da família estável e próspera, onde a mulher é louvada e os filhos são abençoados. Parece o final feliz de um filme de Hollywood."
+    },
+    {
+      "type": "paragraph",
+      "text": "**O Gancho:** Mas... e quando você faz tudo certo e a vida dá errado? E quando o justo sofre e o ímpio prospera? Provérbios diz: \"Faça o bem e terá o bem\". Mas a realidade às vezes contradiz isso. Para equilibrar essa visão otimista, precisamos do livro mais cínico e honesto da Bíblia. O próximo livro vai questionar o sentido de tudo. Vamos para **Eclesiastes**."
+    },
+    {
+      "type": "heading2",
+      "text": "5. LIÇÃO PARA HOJE"
+    },
+    {
+      "type": "paragraph",
+      "text": "**Informação não é Sabedoria.**"
+    },
+    {
+      "type": "paragraph",
+      "text": "Vivemos na era da informação. Temos o Google e a IA que nos dão respostas em segundos, mas nunca fomos tão tolos nas nossas decisões relacionais e emocionais. Provérbios ensina que sabedoria é saber **aplicar** o conhecimento no tempo certo."
+    },
+    {
+      "type": "bullet",
+      "text": "Conhecimento é saber que tomate é uma fruta."
+    },
+    {
+      "type": "bullet",
+      "text": "Sabedoria é não colocar tomate na salada de frutas. A lição prática: antes de tomar uma decisão hoje (financeira ou relacional), pare e pergunte: \"Isso é lícito, mas... **é sábio?** Qual será a consequência disso daqui a 5 anos?\". Busque conselheiros, pois *\"na multidão de conselhos há segurança\"* (Pv 11:14)."
+    }
+  ]
+}

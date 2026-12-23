@@ -1,0 +1,163 @@
+{
+  "orig_index": 43,
+  "group": "PONTE, EVANGELHOS E ATOS",
+  "title": "LUCAS",
+  "is_interlude": false,
+  "image": "image44.jpg",
+  "bg_color": "FFF1F2",
+  "accent_color": "E11D48",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Coloque o seu jaleco de médico e prepare o coração. Se Mateus apresentou o \"Rei\" e Marcos o \"Servo Imparável\", **Lucas** apresenta o **\"Filho do Homem\"** — o Salvador perfeito, compassivo e universal."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lucas não era judeu. Ele era um grego, um médico culto, um historiador meticuloso e companheiro de viagens do Apóstolo Paulo. Ele não estava lá quando Jesus andou sobre as águas, então ele fez o que um bom investigador faria: entrevistou as testemunhas oculares (provavelmente incluindo a própria Virgem Maria) e escreveu um relato ordenado, detalhado e incrivelmente humano."
+    },
+    {
+      "type": "paragraph",
+      "text": "Este é o Evangelho dos marginalizados. Se você já se sentiu excluído, pobre, indigno ou invisível, Lucas escreveu este livro para você."
+    },
+    {
+      "type": "heading2",
+      "text": "1. O CENÁRIO (Intro)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Escrito por volta de **60 d.C.**, o livro é endereçado a um homem chamado \"Teófilo\" (que significa \"Amigo de Deus\"), provavelmente um oficial romano de alta patente que financiou a pesquisa de Lucas. O mundo grego da época adorava o \"homem ideal\" (basta ver as estátuas gregas fisicamente perfeitas e a filosofia de Sócrates e Platão). Lucas diz aos gregos: *\"Vocês procuram o homem perfeito? Eu o encontrei. Mas a perfeição d'Ele não está nos músculos ou na lógica fria, está numa compaixão que o mundo nunca viu\"*."
+    },
+    {
+      "type": "heading2",
+      "text": "2. A NARRATIVA PASSO A PASSO"
+    },
+    {
+      "type": "heading3",
+      "text": "Ato I: Os Cânticos e a Manjedoura (Capítulos 1-3)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lucas começa com os bastidores do nascimento. Enquanto Mateus contou a história do ponto de vista de José, Lucas conta do ponto de vista de **Maria**. Temos a visita do anjo Gabriel a Zacarias (pai de João Batista) e a Maria. O livro está cheio de cânticos de alegria: o *Magnificat* de Maria, o *Benedictus* de Zacarias e o *Nunc Dimittis* de Simeão."
+    },
+    {
+      "type": "paragraph",
+      "text": "Mas repare no contraste social: quando Jesus nasce, Lucas não menciona Reis Magos ricos com ouro e incenso. Ele foca nos **pastores de ovelhas** — a classe mais baixa, suja e desprezada da época. São eles que recebem o coral de anjos. A genealogia de Lucas também é diferente. Mateus rastreou Jesus até Abraão (o pai dos judeus). Lucas rastreia Jesus até **Adão** (o pai de toda a humanidade). Jesus não veio apenas para uma nação; Ele é o resgate de toda a raça humana."
+    },
+    {
+      "type": "heading3",
+      "text": "Ato II: O Médico e os Marginalizados (Capítulos 4-9)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Jesus começa o seu ministério na sinagoga de Nazaré, lendo o profeta Isaías e declarando o seu \"Manifesto de Governo\": *\"O Espírito do Senhor está sobre mim, porque me ungiu para pregar as boas-novas* ***aos pobres****... para pôr em liberdade os oprimidos\"* (Lucas 4:18)."
+    },
+    {
+      "type": "paragraph",
+      "text": "O foco de Lucas é em como Jesus toca naqueles que a religião rejeitava:"
+    },
+    {
+      "type": "bullet",
+      "text": "Ele perdoa uma mulher considerada \"pecadora pública\" que chora e lava os Seus pés com as lágrimas na casa de um fariseu arrogante."
+    },
+    {
+      "type": "bullet",
+      "text": "Ele cura o servo do centurião (um inimigo)."
+    },
+    {
+      "type": "bullet",
+      "text": "Ele ressuscita o filho único de uma viúva pobre em Naim (mulheres viúvas eram as mais vulneráveis da sociedade)."
+    },
+    {
+      "type": "bullet",
+      "text": "Ele eleva as **mulheres**. Numa cultura em que os rabinos nem sequer ensinavam mulheres, Lucas destaca Maria, Marta, Maria Madalena e outras que financiavam e seguiam o ministério de Jesus de perto."
+    },
+    {
+      "type": "heading3",
+      "text": "Ato III: O Caminho para Jerusalém e as Parábolas Perdidas (Capítulos 10-19)"
+    },
+    {
+      "type": "paragraph",
+      "text": "A maior parte desta seção é exclusiva de Lucas. É a longa caminhada em direção à cruz, recheada das parábolas mais famosas e emocionantes da Bíblia."
+    },
+    {
+      "type": "bullet",
+      "text": "**O Bom Samaritano (Lucas 10:25-37):** Um mestre da lei pergunta: \"Quem é o meu próximo?\". Jesus conta a história de um homem espancado. O Sacerdote e o Levita (os religiosos) passam de largo. Quem o salva? Um **Samaritano** (um povo mestiço que os judeus odiavam profundamente). Jesus diz: O seu próximo é quem precisa de você, mesmo que seja o seu inimigo."
+    },
+    {
+      "type": "bullet",
+      "text": "**O Capítulo 15 (O Coração de Deus):** A tríade das coisas perdidas."
+    },
+    {
+      "type": "numbered",
+      "text": "A Ovelha Perdida (o pastor deixa as 99 e vai atrás de 1)."
+    },
+    {
+      "type": "numbered",
+      "text": "A Moeda Perdida (a mulher varre a casa até encontrar)."
+    },
+    {
+      "type": "numbered",
+      "text": "**O Filho Pródigo (Lucas 15:11-32):** A maior história já contada. Um filho pede a herança, gasta tudo com prostitutas e acaba comendo comida de porcos. Quando decide voltar como escravo, o Pai não o humilha. O Pai *corre*, o abraça, o beija e dá uma festa. É o escândalo da Graça."
+    },
+    {
+      "type": "bullet",
+      "text": "**Zaqueu:** O encontro com o cobrador de impostos baixinho, corrupto e odiado em Jericó. Jesus se convida para ir à casa dele. Zaqueu se arrepende e devolve o que roubou. Jesus resume o Evangelho: *\"Porque o Filho do Homem veio buscar e salvar o que se havia perdido\"* (Lucas 19:10)."
+    },
+    {
+      "type": "heading3",
+      "text": "Ato IV: O Sangue, o Ladrão e Emaús (Capítulos 20-24)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Como médico, Lucas anota detalhes fisiológicos: no Getsêmani, a agonia de Jesus é tanta que o Seu suor se torna como *\"grandes gotas de sangue\"*. Na cruz, Lucas é o único a registrar a conversa com os dois criminosos crucificados ao lado de Jesus. Um zomba; o outro pede misericórdia. E ali, sangrando e sufocando, Jesus salva a última alma do Seu ministério terreno: *\"Hoje mesmo estarás comigo no Paraíso\"* (Lucas 23:43)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Após a ressurreição, Lucas conta a bela história dos **Discípulos no Caminho de Emaús** (Lucas 24:13-35). Jesus caminha incógnito com dois seguidores tristes e lhes explica como todo o Antigo Testamento apontava para Ele. Os corações deles \"ardem\", e eles só O reconhecem ao partir do pão."
+    },
+    {
+      "type": "heading2",
+      "text": "3. PAUSA PARA ENTENDIMENTO"
+    },
+    {
+      "type": "paragraph",
+      "text": "**O que isso significa?**"
+    },
+    {
+      "type": "numbered",
+      "text": "**Graça Inclusiva:** O tema central de Lucas é que o Evangelho rompe barreiras sociais, étnicas e de gênero. Os heróis das histórias de Lucas são frequentemente samaritanos, leprosos, viúvas e pecadores arrependidos."
+    },
+    {
+      "type": "numbered",
+      "text": "**O Espírito Santo e a Oração:** Lucas menciona o Espírito Santo e a vida de oração de Jesus mais do que qualquer outro evangelista. Ele mostra que a humanidade perfeita de Jesus era sustentada por uma dependência total do Pai em oração."
+    },
+    {
+      "type": "numbered",
+      "text": "**A Reversão Divina:** No Reino de Deus, os últimos serão os primeiros. Os ricos (como o rico da história de Lázaro) que ignoram o sofrimento são julgados, enquanto os mendigos são consolados no seio de Abraão."
+    },
+    {
+      "type": "heading2",
+      "text": "4. CONCLUSÃO E CONEXÃO"
+    },
+    {
+      "type": "paragraph",
+      "text": "O médico Lucas termina o seu relatório provando que Jesus é a resposta exata para a dor humana. Mas a história não acaba aqui. Lucas deixou um \"gancho\" para a sua própria sequência: ele escreverá o livro de **Atos dos Apóstolos** para contar o que aconteceu depois que Jesus subiu aos céus."
+    },
+    {
+      "type": "paragraph",
+      "text": "**O Gancho:** Já vimos Jesus como o Rei Judeu (Mateus), o Servo de Ação (Marcos) e o Filho do Homem (Lucas). Estes três são chamados \"Evangelhos Sinóticos\" porque \"veem juntos\" a história sob ângulos parecidos. Mas o quarto Evangelho é de outra dimensão. Ele não começa na manjedoura; começa na eternidade, antes da criação do Universo. Ele foi escrito pelo melhor amigo de Jesus, que encostou a cabeça no Seu peito. Prepare-se para o voo da águia: o sublime **Evangelho de João**."
+    },
+    {
+      "type": "heading2",
+      "text": "5. LIÇÃO PARA HOJE"
+    },
+    {
+      "type": "paragraph",
+      "text": "**Deus corre para o filho que volta.**"
+    },
+    {
+      "type": "paragraph",
+      "text": "A parábola do Filho Pródigo (Lucas 15) não é apenas uma história bonita; é o raio-X do coração de Deus. Naquela cultura, um idoso correr em público era uma desonra humilhante (ele tinha que levantar a túnica e mostrar as pernas). O Pai da história aceita a humilhação para chegar ao filho antes que a cidade o apedrejasse pelo que ele fez. A lição prática: Não importa em qual \"chiqueiro\" as suas más decisões o colocaram. Se você der um passo em direção a casa, com um coração quebrantado, você não encontrará um juiz de braços cruzados com uma lista dos seus erros. Você encontrará um Pai correndo na sua direção para o abraçar."
+    }
+  ]
+}
