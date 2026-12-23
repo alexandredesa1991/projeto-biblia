@@ -220,22 +220,25 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
         }
       }
 
-      // 6. Editorial Signature Footer
-      const footY = H - 108;
+      // 6. Site Link CTA Footer (no personal name on shared cards)
+      const siteHost = typeof window !== 'undefined' ? window.location.host : '';
+      const footY = H - 116;
       ctx.strokeStyle = '#DFD2B8';
       ctx.lineWidth = 1.5;
       ctx.beginPath();
-      ctx.moveTo(W / 2 - 220, footY - 38);
-      ctx.lineTo(W / 2 + 220, footY - 38);
+      ctx.moveTo(W / 2 - 260, footY - 36);
+      ctx.lineTo(W / 2 + 260, footY - 36);
       ctx.stroke();
 
       ctx.fillStyle = '#1E293B';
-      ctx.font = '700 24px "EB Garamond", Georgia, serif';
+      ctx.font = '700 25px "EB Garamond", Georgia, serif';
       ctx.fillText('Guia Panorâmico das Escrituras', W / 2, footY);
 
-      ctx.fillStyle = '#766E60';
-      ctx.font = '600 18px Inter, sans-serif';
-      ctx.fillText('ALEXANDRE DE SÁ  ·  66 LIVROS BÍBLICOS', W / 2, footY + 30);
+      const ctaLabel = siteHost ? `Acesse gratuitamente: ${siteHost}` : '66 Livros Bíblicos · Leia o panorama completo';
+      const ctaFontSize = ctaLabel.length > 48 ? 17 : 20;
+      ctx.fillStyle = gTheme.accent;
+      ctx.font = `600 ${ctaFontSize}px Inter, sans-serif`;
+      ctx.fillText(ctaLabel, W / 2, footY + 34);
 
       if (!cancelled) {
         setDataUrl(canvas.toDataURL('image/png'));
@@ -250,10 +253,13 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
 
   if (!open) return null;
 
+  const siteOrigin = typeof window !== 'undefined' ? window.location.origin : '';
+  const chapterUrl = siteOrigin ? `${siteOrigin}/livro/${chapter.slug}` : '';
+
   const whatsappText =
     kind === 'verse'
-      ? `📖 *${chapter.title}* (${chapter.meta.theme})\n\n“${chapter.meta.key_verse_text}”\n— *${chapter.meta.key_verse_ref}*\n\n✨ _Guia Panorâmico das Escrituras · Alexandre de Sá_`
-      : `📖 *${chapter.title} — Lição para Hoje*\n\n*${lesson.headline}*\n${lesson.body}\n\n✨ _Guia Panorâmico das Escrituras · Alexandre de Sá_`;
+      ? `📖 *${chapter.title}* (${chapter.meta.theme})\n\n“${chapter.meta.key_verse_text}”\n— *${chapter.meta.key_verse_ref}*\n\n✨ Leia o panorama completo no *Guia Panorâmico das Escrituras*:\n${chapterUrl}`
+      : `📖 *${chapter.title} — Lição para Hoje*\n\n*${lesson.headline}*\n${lesson.body}\n\n✨ Leia o panorama completo no *Guia Panorâmico das Escrituras*:\n${chapterUrl}`;
 
   const handleDownload = () => {
     if (!dataUrl) return;
@@ -281,6 +287,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
         await navigator.share({
           title: `${chapter.title} — Guia Panorâmico das Escrituras`,
           text: whatsappText,
+          url: chapterUrl || undefined,
         });
         return;
       }
