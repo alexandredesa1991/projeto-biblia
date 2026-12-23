@@ -1,8 +1,7 @@
 .git/
 .github/
 .env*
-editorial/
-src/
+/editorial/
 .next/cache/
 node_modules/.cache/
 .cache/
@@ -11,8 +10,3 @@ coverage/
 *.map
 *.d.ts
 *.tsbuildinfo
-README.md
-tsconfig.json
-vite.config.ts
-firebase.json
-index.html

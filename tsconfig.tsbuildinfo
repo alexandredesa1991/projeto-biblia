@@ -1,1 +1,0 @@
-{"root":["./src/App.tsx","./src/main.tsx","./src/components/SearchModal.tsx","./src/components/ShareCardModal.tsx","./src/components/TopNav.tsx","./src/hooks/useReadingState.ts","./src/lib/search.ts","./src/lib/text.ts","./src/lib/themes.ts","./src/pages/HomePage.tsx","./src/pages/ReaderPage.tsx","./src/types/book.ts"],"version":"5.9.3"}
